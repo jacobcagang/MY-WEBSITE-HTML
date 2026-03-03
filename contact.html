@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom right, #a8edea, #fed6e3);
+            color: #333;
+        }
+
+        header {
+            background: rgba(11,28,109,0.9);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 60px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-section img {
+            width: 55px;
+            margin-right: 15px;
+        }
+
+        .school-name {
+            color: gold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 18px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            background: gold;
+            color: black;
+        }
+
+        /* CONTACT SECTION */
+        .contact-section {
+            padding: 100px 60px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .contact-card {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .contact-card img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .contact-info {
+            flex: 1;
+        }
+
+        .contact-info h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        @media (max-width: 900px) {
+            .contact-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-card img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+
+        /* Navigation buttons */
+        .navigation-buttons {
+            text-align: center;
+            margin: 30px 0 50px 0; /* mas malapit sa content at pantay na spacing */
+        }
+
+        .navigation-buttons a {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 0 10px;
+            background: #0b1c6d;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navigation-buttons a:hover {
+            background: gold;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-section">
+        <img src="image/ust logo.png" alt="Logo">
+        <div class="school-name">
+            <h2>UST ANGELICUM COLLEGE</h2>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="personalinfo.html">PERSONAL INFO</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="skills.html">IT SKILLS</a></li>
+            <li><a href="hobbies.html">HOBBIES</a></li>
+            <li><a href="references.html">REFERENCES</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="gallery.html">PHOTO</a></li>
+            <li><a href="videos.html">VIDEO</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+    <div class="contact-card">
+        <img src="image/suit.png" alt="Your Photo">
+        <div class="contact-info">
+            <h2>JACOB MARQUIZ S. CAGANG</h2>
+            <p><strong>Address:</strong> BLK 6 LOT 9 MANUNGGAL ST. TATALON, QUEZON CITY </p>
+            <p><strong>Phone:</strong> 09161701984 </p>
+            <p><strong>Email:</strong> jacob.cagang.college@ustangelicum.edu.ph </p>
+            <p><strong>Facebook:</strong> Jacob Cagang</p>
+            <p><strong>Instagram:</strong> cobiii05 </p>
+        </div>
+    </div>
+
+</section>
+
+<div class="navigation-buttons">
+    <a href="references.html">Previous</a>
+    <a href="gallery.html">Next</a>
+</div>
+
+</body>
+</html>

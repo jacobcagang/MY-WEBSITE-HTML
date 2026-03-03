@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Information - Jacob Cagang</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom right, #a8edea, #fed6e3); /* full-page gradient */
+            color: #333;
+        }
+
+        header {
+            background: rgba(11,28,109,0.9);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 60px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-section img {
+            width: 55px;
+            margin-right: 15px;
+        }
+
+        .school-name {
+            color: gold;
+        }
+
+        .school-name h2 {
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 18px;
+            display: block;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            background: gold;
+            color: black;
+        }
+
+        .hero {
+            padding: 60px 20px;
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .hero img {
+            width: 300px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-text h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .family {
+            padding: 60px 20px;
+            max-width: 960px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .family h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .family p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        .parents {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+
+        .parents div {
+            max-width: 220px;
+        }
+
+        .parents h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .parents img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .parents img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .siblings h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .siblings img {
+            width: 300px;
+            border-radius: 10px;
+            object-fit: cover;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .siblings img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .navigation-buttons {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .navigation-buttons a {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 0 10px;
+            background: #0b1c6d;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navigation-buttons a:hover {
+            background: gold;
+            color: black;
+        }
+
+        @media (max-width: 700px) {
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero img {
+                width: 100%;
+                max-width: 300px;
+                margin-bottom: 30px;
+            }
+
+            .parents {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .parents div {
+                max-width: 100%;
+            }
+
+            .siblings img {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo-section">
+        <img src="image/ust logo.png" alt="Logo">
+        <div class="school-name">
+            <h2>UST ANGELICUM COLLEGE</h2>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="personalinfo.html">PERSONAL INFO</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="skills.html">IT SKILLS</a></li>
+            <li><a href="hobbies.html">HOBBIES</a></li>
+            <li><a href="references.html">REFERENCES</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="gallery.html">PHOTO</a></li>
+            <li><a href="videos.html">VIDEO</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-container">
+        <img src="image/suit.png" alt="Jacob Cagang">
+        <div class="hero-text">
+            <h1>Jacob Cagang</h1>
+            <p>
+             My name is Jacob Cagang. I’m 19 years old and I consider myself a motivated and
+             responsible individual. I always do my best in everything I do and continuously work 
+             on improving myself.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="family">
+    <h1>Family Background</h1>
+    <p>
+        I come from a loving and supportive family. My parents help me make good decisions and guide me when I am unsure about things.
+        I have four siblings, and I am the middle child. We support each other, and they motivate me to do better and work hard for my goals.
+    </p>
+
+    <div class="parents">
+        <div>
+            <h3>Joel A. Cagang</h3>
+            <img src="image/joel.png" alt="Father">
+        </div>
+        <div>
+            <h3>Mersion S. Cagang</h3>
+            <img src="image/mama.png" alt="Mother">
+        </div>
+    </div>
+
+    <div class="siblings">
+        <h3>My Siblings</h3>
+        <img src="image/siblings.png" alt="Siblings">
+    </div>
+</section>
+
+<div class="navigation-buttons">
+    <a href="index.html">Previous</a>
+    <a href="education.html">Next</a>
+</div>
+
+</body>
+</html>
